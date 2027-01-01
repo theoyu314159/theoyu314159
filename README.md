@@ -8,7 +8,7 @@ yuyoru
 - 學生會網站協助開發
 - 科展作品
 - SITCON年會demo展實品
-- APCS風狂刷題
+- APCS瘋狂刷題
 
 ## 常用工具
 - HackMD
